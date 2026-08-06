@@ -28,3 +28,21 @@
   transform: translateY(-5px);
   background-color: #1d4ed8;
 }
+@media (max-width:768px){
+
+.skills-list{
+justify-content:center;
+}
+
+.skill{
+width:140px;
+}
+
+}
+.skill{
+    transition:.3s;
+}
+
+.skill:hover{
+    transform:scale(1.08);
+}

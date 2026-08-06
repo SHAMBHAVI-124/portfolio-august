@@ -14,7 +14,7 @@ function Skills() {
   ];
 
   return (
-    <section className="skills">
+    <section className="skills" id="skills">
 
       <h2>My Skills</h2>
 

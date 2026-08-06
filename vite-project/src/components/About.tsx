@@ -1,28 +1,34 @@
 import "../styles/About.css";
+import { motion } from "framer-motion";
 
 function About() {
   return (
-    <section className="about">
+    <motion.section
+      className="about"
+      id="about"
+      initial={{ opacity: 0, y: 60 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.8 }}
+      viewport={{ once: true }}
+    >
       <h2>About Me</h2>
 
       <p>
-        <p>
-         <p>
-     I'm a Computer Science Engineering student from
-     MIT Mysore who loves building modern websites,
-     learning React, and exploring Artificial Intelligence.
-     I'm continuously improving my development skills
-      by building real-world projects.
-      </p>
-   
-</p>
+        I'm a Computer Science Engineering student from MIT Mysore who loves
+        building modern websites, learning React, and exploring Artificial
+        Intelligence.
       </p>
 
       <p>
-        I enjoy learning new technologies and building projects that
-        improve my skills every day.
+        I'm continuously improving my development skills by building real-world
+        projects.
       </p>
-    </section>
+
+      <p>
+        I enjoy learning new technologies and building projects that improve my
+        skills every day.
+      </p>
+    </motion.section>
   );
 }
 
